@@ -6,3 +6,8 @@ GET http://127.0.0.1:8000
 ###
 #UJI KONEKTIFITAS DATABASE 
 GET http://127.0.0.1:8000/health/database
+
+###
+GET http://127.0.0.1:8000/health/database
+
+
