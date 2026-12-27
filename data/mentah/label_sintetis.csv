@@ -1,0 +1,301 @@
+﻿id_pelanggan,label_sintetis,alasan_skenario
+PLG0001,NORMAL,Aktivitas normal
+PLG0002,NORMAL,Aktivitas normal
+PLG0003,NORMAL,Aktivitas normal
+PLG0004,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0005,NORMAL,Aktivitas normal
+PLG0006,NORMAL,Aktivitas normal
+PLG0007,NORMAL,Aktivitas normal
+PLG0008,NORMAL,Aktivitas normal
+PLG0009,NORMAL,Aktivitas normal
+PLG0010,NORMAL,Aktivitas normal
+PLG0011,NORMAL,Aktivitas normal
+PLG0012,NORMAL,Aktivitas normal
+PLG0013,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0014,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0015,NORMAL,Aktivitas normal
+PLG0016,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0017,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0018,NORMAL,Aktivitas normal
+PLG0019,NORMAL,Aktivitas normal
+PLG0020,NORMAL,Aktivitas normal
+PLG0021,NORMAL,Aktivitas normal
+PLG0022,NORMAL,Aktivitas normal
+PLG0023,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0024,NORMAL,Aktivitas normal
+PLG0025,NORMAL,Aktivitas normal
+PLG0026,NORMAL,Aktivitas normal
+PLG0027,NORMAL,Aktivitas normal
+PLG0028,NORMAL,Aktivitas normal
+PLG0029,NORMAL,Aktivitas normal
+PLG0030,NORMAL,Aktivitas normal
+PLG0031,NORMAL,Aktivitas normal
+PLG0032,NORMAL,Aktivitas normal
+PLG0033,NORMAL,Aktivitas normal
+PLG0034,NORMAL,Aktivitas normal
+PLG0035,NORMAL,Aktivitas normal
+PLG0036,NORMAL,Aktivitas normal
+PLG0037,NORMAL,Aktivitas normal
+PLG0038,NORMAL,Aktivitas normal
+PLG0039,NORMAL,Aktivitas normal
+PLG0040,NORMAL,Aktivitas normal
+PLG0041,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0042,NORMAL,Aktivitas normal
+PLG0043,NORMAL,Aktivitas normal
+PLG0044,NORMAL,Aktivitas normal
+PLG0045,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0046,NORMAL,Aktivitas normal
+PLG0047,NORMAL,Aktivitas normal
+PLG0048,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0049,NORMAL,Aktivitas normal
+PLG0050,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0051,NORMAL,Aktivitas normal
+PLG0052,NORMAL,Aktivitas normal
+PLG0053,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0054,NORMAL,Aktivitas normal
+PLG0055,NORMAL,Aktivitas normal
+PLG0056,NORMAL,Aktivitas normal
+PLG0057,NORMAL,Aktivitas normal
+PLG0058,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0059,NORMAL,Aktivitas normal
+PLG0060,NORMAL,Aktivitas normal
+PLG0061,NORMAL,Aktivitas normal
+PLG0062,NORMAL,Aktivitas normal
+PLG0063,NORMAL,Aktivitas normal
+PLG0064,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0065,NORMAL,Aktivitas normal
+PLG0066,NORMAL,Aktivitas normal
+PLG0067,NORMAL,Aktivitas normal
+PLG0068,NORMAL,Aktivitas normal
+PLG0069,NORMAL,Aktivitas normal
+PLG0070,NORMAL,Aktivitas normal
+PLG0071,NORMAL,Aktivitas normal
+PLG0072,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0073,NORMAL,Aktivitas normal
+PLG0074,NORMAL,Aktivitas normal
+PLG0075,NORMAL,Aktivitas normal
+PLG0076,NORMAL,Aktivitas normal
+PLG0077,NORMAL,Aktivitas normal
+PLG0078,NORMAL,Aktivitas normal
+PLG0079,NORMAL,Aktivitas normal
+PLG0080,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0081,NORMAL,Aktivitas normal
+PLG0082,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0083,NORMAL,Aktivitas normal
+PLG0084,NORMAL,Aktivitas normal
+PLG0085,NORMAL,Aktivitas normal
+PLG0086,NORMAL,Aktivitas normal
+PLG0087,NORMAL,Aktivitas normal
+PLG0088,NORMAL,Aktivitas normal
+PLG0089,NORMAL,Aktivitas normal
+PLG0090,NORMAL,Aktivitas normal
+PLG0091,NORMAL,Aktivitas normal
+PLG0092,NORMAL,Aktivitas normal
+PLG0093,NORMAL,Aktivitas normal
+PLG0094,NORMAL,Aktivitas normal
+PLG0095,NORMAL,Aktivitas normal
+PLG0096,NORMAL,Aktivitas normal
+PLG0097,NORMAL,Aktivitas normal
+PLG0098,NORMAL,Aktivitas normal
+PLG0099,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0100,NORMAL,Aktivitas normal
+PLG0101,NORMAL,Aktivitas normal
+PLG0102,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0103,NORMAL,Aktivitas normal
+PLG0104,NORMAL,Aktivitas normal
+PLG0105,NORMAL,Aktivitas normal
+PLG0106,NORMAL,Aktivitas normal
+PLG0107,NORMAL,Aktivitas normal
+PLG0108,NORMAL,Aktivitas normal
+PLG0109,NORMAL,Aktivitas normal
+PLG0110,NORMAL,Aktivitas normal
+PLG0111,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0112,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0113,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0114,NORMAL,Aktivitas normal
+PLG0115,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0116,NORMAL,Aktivitas normal
+PLG0117,NORMAL,Aktivitas normal
+PLG0118,NORMAL,Aktivitas normal
+PLG0119,NORMAL,Aktivitas normal
+PLG0120,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0121,NORMAL,Aktivitas normal
+PLG0122,NORMAL,Aktivitas normal
+PLG0123,NORMAL,Aktivitas normal
+PLG0124,NORMAL,Aktivitas normal
+PLG0125,NORMAL,Aktivitas normal
+PLG0126,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0127,NORMAL,Aktivitas normal
+PLG0128,NORMAL,Aktivitas normal
+PLG0129,NORMAL,Aktivitas normal
+PLG0130,NORMAL,Aktivitas normal
+PLG0131,NORMAL,Aktivitas normal
+PLG0132,NORMAL,Aktivitas normal
+PLG0133,NORMAL,Aktivitas normal
+PLG0134,NORMAL,Aktivitas normal
+PLG0135,NORMAL,Aktivitas normal
+PLG0136,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0137,NORMAL,Aktivitas normal
+PLG0138,NORMAL,Aktivitas normal
+PLG0139,NORMAL,Aktivitas normal
+PLG0140,NORMAL,Aktivitas normal
+PLG0141,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0142,NORMAL,Aktivitas normal
+PLG0143,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0144,NORMAL,Aktivitas normal
+PLG0145,NORMAL,Aktivitas normal
+PLG0146,NORMAL,Aktivitas normal
+PLG0147,NORMAL,Aktivitas normal
+PLG0148,NORMAL,Aktivitas normal
+PLG0149,NORMAL,Aktivitas normal
+PLG0150,NORMAL,Aktivitas normal
+PLG0151,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0152,NORMAL,Aktivitas normal
+PLG0153,NORMAL,Aktivitas normal
+PLG0154,NORMAL,Aktivitas normal
+PLG0155,NORMAL,Aktivitas normal
+PLG0156,NORMAL,Aktivitas normal
+PLG0157,NORMAL,Aktivitas normal
+PLG0158,NORMAL,Aktivitas normal
+PLG0159,NORMAL,Aktivitas normal
+PLG0160,NORMAL,Aktivitas normal
+PLG0161,NORMAL,Aktivitas normal
+PLG0162,NORMAL,Aktivitas normal
+PLG0163,NORMAL,Aktivitas normal
+PLG0164,NORMAL,Aktivitas normal
+PLG0165,NORMAL,Aktivitas normal
+PLG0166,NORMAL,Aktivitas normal
+PLG0167,NORMAL,Aktivitas normal
+PLG0168,NORMAL,Aktivitas normal
+PLG0169,NORMAL,Aktivitas normal
+PLG0170,NORMAL,Aktivitas normal
+PLG0171,NORMAL,Aktivitas normal
+PLG0172,NORMAL,Aktivitas normal
+PLG0173,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0174,NORMAL,Aktivitas normal
+PLG0175,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0176,NORMAL,Aktivitas normal
+PLG0177,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0178,NORMAL,Aktivitas normal
+PLG0179,NORMAL,Aktivitas normal
+PLG0180,NORMAL,Aktivitas normal
+PLG0181,NORMAL,Aktivitas normal
+PLG0182,NORMAL,Aktivitas normal
+PLG0183,NORMAL,Aktivitas normal
+PLG0184,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0185,NORMAL,Aktivitas normal
+PLG0186,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0187,NORMAL,Aktivitas normal
+PLG0188,NORMAL,Aktivitas normal
+PLG0189,NORMAL,Aktivitas normal
+PLG0190,NORMAL,Aktivitas normal
+PLG0191,NORMAL,Aktivitas normal
+PLG0192,NORMAL,Aktivitas normal
+PLG0193,NORMAL,Aktivitas normal
+PLG0194,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0195,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0196,NORMAL,Aktivitas normal
+PLG0197,NORMAL,Aktivitas normal
+PLG0198,NORMAL,Aktivitas normal
+PLG0199,NORMAL,Aktivitas normal
+PLG0200,NORMAL,Aktivitas normal
+PLG0201,NORMAL,Aktivitas normal
+PLG0202,NORMAL,Aktivitas normal
+PLG0203,NORMAL,Aktivitas normal
+PLG0204,NORMAL,Aktivitas normal
+PLG0205,NORMAL,Aktivitas normal
+PLG0206,NORMAL,Aktivitas normal
+PLG0207,NORMAL,Aktivitas normal
+PLG0208,NORMAL,Aktivitas normal
+PLG0209,NORMAL,Aktivitas normal
+PLG0210,NORMAL,Aktivitas normal
+PLG0211,NORMAL,Aktivitas normal
+PLG0212,NORMAL,Aktivitas normal
+PLG0213,NORMAL,Aktivitas normal
+PLG0214,NORMAL,Aktivitas normal
+PLG0215,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0216,NORMAL,Aktivitas normal
+PLG0217,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0218,NORMAL,Aktivitas normal
+PLG0219,NORMAL,Aktivitas normal
+PLG0220,NORMAL,Aktivitas normal
+PLG0221,NORMAL,Aktivitas normal
+PLG0222,NORMAL,Aktivitas normal
+PLG0223,NORMAL,Aktivitas normal
+PLG0224,NORMAL,Aktivitas normal
+PLG0225,NORMAL,Aktivitas normal
+PLG0226,NORMAL,Aktivitas normal
+PLG0227,NORMAL,Aktivitas normal
+PLG0228,NORMAL,Aktivitas normal
+PLG0229,NORMAL,Aktivitas normal
+PLG0230,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0231,NORMAL,Aktivitas normal
+PLG0232,NORMAL,Aktivitas normal
+PLG0233,NORMAL,Aktivitas normal
+PLG0234,NORMAL,Aktivitas normal
+PLG0235,NORMAL,Aktivitas normal
+PLG0236,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0237,NORMAL,Aktivitas normal
+PLG0238,NORMAL,Aktivitas normal
+PLG0239,NORMAL,Aktivitas normal
+PLG0240,NORMAL,Aktivitas normal
+PLG0241,NORMAL,Aktivitas normal
+PLG0242,NORMAL,Aktivitas normal
+PLG0243,NORMAL,Aktivitas normal
+PLG0244,NORMAL,Aktivitas normal
+PLG0245,NORMAL,Aktivitas normal
+PLG0246,NORMAL,Aktivitas normal
+PLG0247,NORMAL,Aktivitas normal
+PLG0248,NORMAL,Aktivitas normal
+PLG0249,NORMAL,Aktivitas normal
+PLG0250,NORMAL,Aktivitas normal
+PLG0251,NORMAL,Aktivitas normal
+PLG0252,NORMAL,Aktivitas normal
+PLG0253,NORMAL,Aktivitas normal
+PLG0254,NORMAL,Aktivitas normal
+PLG0255,NORMAL,Aktivitas normal
+PLG0256,NORMAL,Aktivitas normal
+PLG0257,NORMAL,Aktivitas normal
+PLG0258,NORMAL,Aktivitas normal
+PLG0259,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0260,NORMAL,Aktivitas normal
+PLG0261,NORMAL,Aktivitas normal
+PLG0262,NORMAL,Aktivitas normal
+PLG0263,NORMAL,Aktivitas normal
+PLG0264,NORMAL,Aktivitas normal
+PLG0265,NORMAL,Aktivitas normal
+PLG0266,NORMAL,Aktivitas normal
+PLG0267,NORMAL,Aktivitas normal
+PLG0268,NORMAL,Aktivitas normal
+PLG0269,NORMAL,Aktivitas normal
+PLG0270,NORMAL,Aktivitas normal
+PLG0271,NORMAL,Aktivitas normal
+PLG0272,NORMAL,Aktivitas normal
+PLG0273,NORMAL,Aktivitas normal
+PLG0274,NORMAL,Aktivitas normal
+PLG0275,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0276,NORMAL,Aktivitas normal
+PLG0277,NORMAL,Aktivitas normal
+PLG0278,NORMAL,Aktivitas normal
+PLG0279,NORMAL,Aktivitas normal
+PLG0280,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0281,NORMAL,Aktivitas normal
+PLG0282,NORMAL,Aktivitas normal
+PLG0283,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0284,NORMAL,Aktivitas normal
+PLG0285,NORMAL,Aktivitas normal
+PLG0286,NORMAL,Aktivitas normal
+PLG0287,NORMAL,Aktivitas normal
+PLG0288,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0289,NORMAL,Aktivitas normal
+PLG0290,NORMAL,Aktivitas normal
+PLG0291,NORMAL,Aktivitas normal
+PLG0292,NORMAL,Aktivitas normal
+PLG0293,NORMAL,Aktivitas normal
+PLG0294,NORMAL,Aktivitas normal
+PLG0295,NORMAL,Aktivitas normal
+PLG0296,MENCURIGAKAN,Simulasi login gagal berulang dan transaksi cepat
+PLG0297,NORMAL,Aktivitas normal
+PLG0298,NORMAL,Aktivitas normal
+PLG0299,NORMAL,Aktivitas normal
+PLG0300,NORMAL,Aktivitas normal
