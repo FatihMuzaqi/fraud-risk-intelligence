@@ -1,0 +1,721 @@
+﻿nama_file,nomor_baris,alasan,data
+perangkat.csv,2,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0001'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0001', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-05T05:09:23', 'dibuat_pada': '2026-10-05T05:09:23'}"
+perangkat.csv,3,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0002'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0002', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-12T07:09:11', 'dibuat_pada': '2026-08-12T07:09:11'}"
+perangkat.csv,4,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0003'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0003', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-25T20:46:35', 'dibuat_pada': '2026-09-25T20:46:35'}"
+perangkat.csv,5,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0004'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0004', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-29T19:03:38', 'dibuat_pada': '2026-09-29T19:03:38'}"
+perangkat.csv,6,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0005'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0005', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-03T11:35:15', 'dibuat_pada': '2026-10-03T11:35:15'}"
+perangkat.csv,7,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0006'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0006', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-25T23:25:31', 'dibuat_pada': '2026-08-25T23:25:31'}"
+perangkat.csv,8,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0007'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0007', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-23T19:58:32', 'dibuat_pada': '2026-08-23T19:58:32'}"
+perangkat.csv,9,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0008'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0008', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-13T08:45:56', 'dibuat_pada': '2026-08-13T08:45:56'}"
+perangkat.csv,10,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0009'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0009', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-14T01:12:27', 'dibuat_pada': '2026-09-14T01:12:27'}"
+perangkat.csv,11,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0010'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0010', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-01T13:30:13', 'dibuat_pada': '2026-08-01T13:30:13'}"
+perangkat.csv,12,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0011'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0011', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-07T18:30:25', 'dibuat_pada': '2026-08-07T18:30:25'}"
+perangkat.csv,13,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0012'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0012', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-18T18:35:38', 'dibuat_pada': '2026-09-18T18:35:38'}"
+perangkat.csv,14,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0013'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0013', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-03T13:02:48', 'dibuat_pada': '2026-09-03T13:02:48'}"
+perangkat.csv,15,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0014'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0014', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-05T12:51:27', 'dibuat_pada': '2026-09-05T12:51:27'}"
+perangkat.csv,16,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0015'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0015', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-12T04:50:28', 'dibuat_pada': '2026-09-12T04:50:28'}"
+perangkat.csv,17,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0016'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0016', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-29T01:06:34', 'dibuat_pada': '2026-09-29T01:06:34'}"
+perangkat.csv,18,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0017'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0017', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-04T12:01:52', 'dibuat_pada': '2026-10-04T12:01:52'}"
+perangkat.csv,19,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0018'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0018', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-04T01:36:17', 'dibuat_pada': '2026-10-04T01:36:17'}"
+perangkat.csv,20,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0019'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0019', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-26T08:02:50', 'dibuat_pada': '2026-08-26T08:02:50'}"
+perangkat.csv,21,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0020'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0020', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-11T17:45:12', 'dibuat_pada': '2026-10-11T17:45:12'}"
+perangkat.csv,22,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0021'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0021', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-27T02:24:52', 'dibuat_pada': '2026-08-27T02:24:52'}"
+perangkat.csv,23,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0022'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0022', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-09T07:57:17', 'dibuat_pada': '2026-10-09T07:57:17'}"
+perangkat.csv,24,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0023'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0023', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-06T09:46:53', 'dibuat_pada': '2026-10-06T09:46:53'}"
+perangkat.csv,25,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0024'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0024', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-18T17:29:08', 'dibuat_pada': '2026-09-18T17:29:08'}"
+perangkat.csv,26,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0025'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0025', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-10-27T13:23:02', 'dibuat_pada': '2026-10-27T13:23:02'}"
+perangkat.csv,27,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0026'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0026', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-01T05:47:13', 'dibuat_pada': '2026-10-01T05:47:13'}"
+perangkat.csv,28,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0027'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0027', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-04T22:31:36', 'dibuat_pada': '2026-08-04T22:31:36'}"
+perangkat.csv,29,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0028'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0028', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-14T12:38:06', 'dibuat_pada': '2026-10-14T12:38:06'}"
+perangkat.csv,30,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0029'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0029', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-16T08:18:37', 'dibuat_pada': '2026-08-16T08:18:37'}"
+perangkat.csv,31,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0030'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0030', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-23T05:18:20', 'dibuat_pada': '2026-09-23T05:18:20'}"
+perangkat.csv,32,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0031'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0031', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-24T02:48:17', 'dibuat_pada': '2026-09-24T02:48:17'}"
+perangkat.csv,33,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0032'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0032', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-07T23:07:41', 'dibuat_pada': '2026-08-07T23:07:41'}"
+perangkat.csv,34,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0033'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0033', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-22T15:06:53', 'dibuat_pada': '2026-09-22T15:06:53'}"
+perangkat.csv,35,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0034'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0034', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-26T05:08:34', 'dibuat_pada': '2026-09-26T05:08:34'}"
+perangkat.csv,36,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0035'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0035', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-11T09:16:22', 'dibuat_pada': '2026-09-11T09:16:22'}"
+perangkat.csv,37,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0036'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0036', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-30T14:05:28', 'dibuat_pada': '2026-08-30T14:05:28'}"
+perangkat.csv,38,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0037'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0037', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-26T22:26:36', 'dibuat_pada': '2026-10-26T22:26:36'}"
+perangkat.csv,39,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0038'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0038', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-10-05T21:07:40', 'dibuat_pada': '2026-10-05T21:07:40'}"
+perangkat.csv,40,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0039'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0039', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-03T23:55:41', 'dibuat_pada': '2026-09-03T23:55:41'}"
+perangkat.csv,41,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0040'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0040', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-29T22:02:36', 'dibuat_pada': '2026-09-29T22:02:36'}"
+perangkat.csv,42,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0041'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0041', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-29T12:58:59', 'dibuat_pada': '2026-10-29T12:58:59'}"
+perangkat.csv,43,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0042'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0042', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-17T07:40:08', 'dibuat_pada': '2026-10-17T07:40:08'}"
+perangkat.csv,44,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0043'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0043', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-03T01:33:13', 'dibuat_pada': '2026-08-03T01:33:13'}"
+perangkat.csv,45,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0044'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0044', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-15T14:53:23', 'dibuat_pada': '2026-10-15T14:53:23'}"
+perangkat.csv,46,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0045'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0045', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-26T13:29:58', 'dibuat_pada': '2026-08-26T13:29:58'}"
+perangkat.csv,47,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0046'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0046', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-06T19:11:02', 'dibuat_pada': '2026-09-06T19:11:02'}"
+perangkat.csv,48,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0047'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0047', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-22T06:06:19', 'dibuat_pada': '2026-08-22T06:06:19'}"
+perangkat.csv,49,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0048'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0048', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-03T14:33:37', 'dibuat_pada': '2026-09-03T14:33:37'}"
+perangkat.csv,50,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0049'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0049', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-22T07:14:48', 'dibuat_pada': '2026-08-22T07:14:48'}"
+perangkat.csv,51,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0050'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0050', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-08T08:17:24', 'dibuat_pada': '2026-09-08T08:17:24'}"
+perangkat.csv,52,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0051'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0051', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-23T13:53:08', 'dibuat_pada': '2026-10-23T13:53:08'}"
+perangkat.csv,53,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0052'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0052', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-03T18:01:37', 'dibuat_pada': '2026-09-03T18:01:37'}"
+perangkat.csv,54,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0053'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0053', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-05T15:11:21', 'dibuat_pada': '2026-10-05T15:11:21'}"
+perangkat.csv,55,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0054'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0054', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-03T08:06:40', 'dibuat_pada': '2026-08-03T08:06:40'}"
+perangkat.csv,56,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0055'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0055', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-17T23:53:25', 'dibuat_pada': '2026-08-17T23:53:25'}"
+perangkat.csv,57,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0056'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0056', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-04T08:56:34', 'dibuat_pada': '2026-08-04T08:56:34'}"
+perangkat.csv,58,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0057'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0057', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-03T05:18:23', 'dibuat_pada': '2026-09-03T05:18:23'}"
+perangkat.csv,59,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0058'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0058', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-12T00:40:07', 'dibuat_pada': '2026-09-12T00:40:07'}"
+perangkat.csv,60,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0059'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0059', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-07T01:22:03', 'dibuat_pada': '2026-09-07T01:22:03'}"
+perangkat.csv,61,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0060'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0060', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-25T09:20:37', 'dibuat_pada': '2026-08-25T09:20:37'}"
+perangkat.csv,62,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0061'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0061', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-07-31T19:44:17', 'dibuat_pada': '2026-07-31T19:44:17'}"
+perangkat.csv,63,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0062'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0062', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-05T00:29:41', 'dibuat_pada': '2026-09-05T00:29:41'}"
+perangkat.csv,64,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0063'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0063', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-04T03:34:59', 'dibuat_pada': '2026-10-04T03:34:59'}"
+perangkat.csv,65,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0064'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0064', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-04T01:36:07', 'dibuat_pada': '2026-10-04T01:36:07'}"
+perangkat.csv,66,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0065'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0065', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-18T21:28:41', 'dibuat_pada': '2026-09-18T21:28:41'}"
+perangkat.csv,67,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0066'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0066', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-01T07:51:30', 'dibuat_pada': '2026-09-01T07:51:30'}"
+perangkat.csv,68,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0067'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0067', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-23T11:40:18', 'dibuat_pada': '2026-09-23T11:40:18'}"
+perangkat.csv,69,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0068'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0068', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-10T11:30:29', 'dibuat_pada': '2026-09-10T11:30:29'}"
+perangkat.csv,70,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0069'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0069', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-05T10:03:44', 'dibuat_pada': '2026-10-05T10:03:44'}"
+perangkat.csv,71,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0070'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0070', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-29T10:03:03', 'dibuat_pada': '2026-09-29T10:03:03'}"
+perangkat.csv,72,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0071'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0071', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-09T02:01:15', 'dibuat_pada': '2026-09-09T02:01:15'}"
+perangkat.csv,73,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0072'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0072', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-30T03:52:37', 'dibuat_pada': '2026-08-30T03:52:37'}"
+perangkat.csv,74,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0073'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0073', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-11T09:30:33', 'dibuat_pada': '2026-09-11T09:30:33'}"
+perangkat.csv,75,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0074'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0074', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-14T19:17:53', 'dibuat_pada': '2026-09-14T19:17:53'}"
+perangkat.csv,76,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0075'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0075', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-05T06:07:22', 'dibuat_pada': '2026-10-05T06:07:22'}"
+perangkat.csv,77,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0076'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0076', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-10-16T17:20:05', 'dibuat_pada': '2026-10-16T17:20:05'}"
+perangkat.csv,78,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0077'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0077', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-03T15:01:50', 'dibuat_pada': '2026-10-03T15:01:50'}"
+perangkat.csv,79,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0078'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0078', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-19T16:53:14', 'dibuat_pada': '2026-09-19T16:53:14'}"
+perangkat.csv,80,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0079'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0079', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-09T17:24:18', 'dibuat_pada': '2026-08-09T17:24:18'}"
+perangkat.csv,81,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0080'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0080', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-22T11:14:52', 'dibuat_pada': '2026-08-22T11:14:52'}"
+perangkat.csv,82,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0081'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0081', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-03T00:42:45', 'dibuat_pada': '2026-08-03T00:42:45'}"
+perangkat.csv,83,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0082'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0082', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-15T18:56:42', 'dibuat_pada': '2026-09-15T18:56:42'}"
+perangkat.csv,84,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0083'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0083', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-13T20:59:37', 'dibuat_pada': '2026-09-13T20:59:37'}"
+perangkat.csv,85,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0084'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0084', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-09T09:39:52', 'dibuat_pada': '2026-10-09T09:39:52'}"
+perangkat.csv,86,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0085'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0085', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-17T15:46:46', 'dibuat_pada': '2026-09-17T15:46:46'}"
+perangkat.csv,87,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0086'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0086', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-14T23:39:48', 'dibuat_pada': '2026-08-14T23:39:48'}"
+perangkat.csv,88,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0087'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0087', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-26T07:50:43', 'dibuat_pada': '2026-10-26T07:50:43'}"
+perangkat.csv,89,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0088'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0088', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-21T21:44:02', 'dibuat_pada': '2026-08-21T21:44:02'}"
+perangkat.csv,90,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0089'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0089', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-05T12:48:52', 'dibuat_pada': '2026-08-05T12:48:52'}"
+perangkat.csv,91,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0090'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0090', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-28T17:39:26', 'dibuat_pada': '2026-10-28T17:39:26'}"
+perangkat.csv,92,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0091'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0091', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-13T14:29:59', 'dibuat_pada': '2026-08-13T14:29:59'}"
+perangkat.csv,93,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0092'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0092', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-12T23:39:26', 'dibuat_pada': '2026-10-12T23:39:26'}"
+perangkat.csv,94,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0093'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0093', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-20T07:09:49', 'dibuat_pada': '2026-10-20T07:09:49'}"
+perangkat.csv,95,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0094'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0094', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-26T18:26:37', 'dibuat_pada': '2026-10-26T18:26:37'}"
+perangkat.csv,96,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0095'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0095', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-13T08:32:08', 'dibuat_pada': '2026-09-13T08:32:08'}"
+perangkat.csv,97,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0096'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0096', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-10-21T04:49:10', 'dibuat_pada': '2026-10-21T04:49:10'}"
+perangkat.csv,98,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0097'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0097', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-14T00:16:20', 'dibuat_pada': '2026-10-14T00:16:20'}"
+perangkat.csv,99,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0098'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0098', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-30T12:13:36', 'dibuat_pada': '2026-09-30T12:13:36'}"
+perangkat.csv,100,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0099'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0099', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-12T08:46:28', 'dibuat_pada': '2026-09-12T08:46:28'}"
+perangkat.csv,101,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0100'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0100', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-08-23T10:12:24', 'dibuat_pada': '2026-08-23T10:12:24'}"
+perangkat.csv,102,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0101'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0101', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-08-31T16:46:28', 'dibuat_pada': '2026-08-31T16:46:28'}"
+perangkat.csv,103,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0102'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0102', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-14T02:13:55', 'dibuat_pada': '2026-08-14T02:13:55'}"
+perangkat.csv,104,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0103'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0103', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-06T20:20:02', 'dibuat_pada': '2026-09-06T20:20:02'}"
+perangkat.csv,105,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0104'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0104', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-10-08T05:52:23', 'dibuat_pada': '2026-10-08T05:52:23'}"
+perangkat.csv,106,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0105'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0105', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-09T22:30:34', 'dibuat_pada': '2026-09-09T22:30:34'}"
+perangkat.csv,107,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0106'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0106', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-22T08:10:22', 'dibuat_pada': '2026-09-22T08:10:22'}"
+perangkat.csv,108,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0107'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0107', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-06T16:53:12', 'dibuat_pada': '2026-08-06T16:53:12'}"
+perangkat.csv,109,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0108'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0108', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-07T11:20:38', 'dibuat_pada': '2026-09-07T11:20:38'}"
+perangkat.csv,110,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0109'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0109', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-22T20:07:39', 'dibuat_pada': '2026-10-22T20:07:39'}"
+perangkat.csv,111,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0110'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0110', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-15T23:14:26', 'dibuat_pada': '2026-09-15T23:14:26'}"
+perangkat.csv,112,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0111'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0111', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-29T15:36:54', 'dibuat_pada': '2026-08-29T15:36:54'}"
+perangkat.csv,113,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0112'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0112', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-09-21T21:56:31', 'dibuat_pada': '2026-09-21T21:56:31'}"
+perangkat.csv,114,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0113'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0113', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'WINDOWS', 'pertama_digunakan_pada': '2026-09-17T01:27:15', 'dibuat_pada': '2026-09-17T01:27:15'}"
+perangkat.csv,115,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0114'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0114', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-09-11T23:22:07', 'dibuat_pada': '2026-09-11T23:22:07'}"
+perangkat.csv,116,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0115'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0115', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-09-07T09:54:00', 'dibuat_pada': '2026-09-07T09:54:00'}"
+perangkat.csv,117,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0116'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0116', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-10-09T23:15:43', 'dibuat_pada': '2026-10-09T23:15:43'}"
+perangkat.csv,118,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0117'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0117', 'jenis_perangkat': 'SMARTPHONE', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-10-28T22:29:04', 'dibuat_pada': '2026-10-28T22:29:04'}"
+perangkat.csv,119,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0118'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0118', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'ANDROID', 'pertama_digunakan_pada': '2026-10-27T17:05:40', 'dibuat_pada': '2026-10-27T17:05:40'}"
+perangkat.csv,120,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0119'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0119', 'jenis_perangkat': 'KOMPUTER', 'sistem_operasi': 'MACOS', 'pertama_digunakan_pada': '2026-08-08T19:24:32', 'dibuat_pada': '2026-08-08T19:24:32'}"
+perangkat.csv,121,"(pymysql.err.ProgrammingError) (1146, ""Table 'fraud_risk_intelligence.perangkat' doesn't exist"")
+[SQL: SELECT perangkat.id_perangkat AS perangkat_id_perangkat, perangkat.jenis_perangkat AS perangkat_jenis_perangkat, perangkat.sistem_operasi AS perangkat_sistem_operasi, perangkat.pertama_digunakan_pada AS perangkat_pertama_digunakan_pada, perangkat.dibuat_pada AS perangkat_dibuat_pada 
+FROM perangkat 
+WHERE perangkat.id_perangkat = %(pk_1)s]
+[parameters: {'pk_1': 'PRK0120'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)","{'id_perangkat': 'PRK0120', 'jenis_perangkat': 'TABLET', 'sistem_operasi': 'IOS', 'pertama_digunakan_pada': '2026-08-13T19:59:59', 'dibuat_pada': '2026-08-13T19:59:59'}"

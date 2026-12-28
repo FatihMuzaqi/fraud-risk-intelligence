@@ -131,25 +131,25 @@ def buat_data_login(pelanggan, perangkat, pelanggan_mencurigakan):
     data = []
     nomor_login = 1
 
+    # Lima perangkat khusus untuk simulasi penggunaan bersama
+    perangkat_bersama = perangkat[:5]
+    nomor_akun_mencurigakan = 0
+
     for orang in pelanggan:
         id_pelanggan = orang["id_pelanggan"]
         mencurigakan = id_pelanggan in pelanggan_mencurigakan
 
-        # Perangkat utama yang digunakan pelanggan
         perangkat_utama = random.choice(perangkat)
-
         jumlah_login = random.randint(8, 20)
 
+        # Aktivitas login normal selama 60 hari
         for _ in range(jumlah_login):
             waktu_login = waktu_acak(WAKTU_AWAL, WAKTU_AKHIR)
 
-            if mencurigakan and random.random() < 0.35:
-                status = "GAGAL"
-            else:
-                status = random.choices(
-                    ["BERHASIL", "GAGAL"],
-                    weights=[0.92, 0.08]
-                )[0]
+            status = random.choices(
+                ["BERHASIL", "GAGAL"],
+                weights=[0.92, 0.08]
+            )[0]
 
             data.append({
                 "id_login": f"LOG{nomor_login:06d}",
@@ -165,20 +165,27 @@ def buat_data_login(pelanggan, perangkat, pelanggan_mencurigakan):
 
             nomor_login += 1
 
-        # Pola login gagal berulang untuk pelanggan mencurigakan
+        # Skenario login mencurigakan pada 3 jam terakhir
         if mencurigakan:
-            perangkat_baru = random.choice(perangkat)
+
+            # Beberapa akun menggunakan perangkat yang sama
+            perangkat_serangan = perangkat_bersama[
+                nomor_akun_mencurigakan % len(perangkat_bersama)
+            ]
+
+            nomor_akun_mencurigakan += 1
 
             waktu_awal_serangan = waktu_acak(
-                WAKTU_AWAL,
-                WAKTU_AKHIR - timedelta(hours=1)
+                WAKTU_AKHIR - timedelta(hours=3),
+                WAKTU_AKHIR - timedelta(hours=2)
             )
 
+            # Lima percobaan login gagal berulang
             for menit in [0, 2, 4, 7, 10]:
                 data.append({
                     "id_login": f"LOG{nomor_login:06d}",
                     "id_pelanggan": id_pelanggan,
-                    "id_perangkat": perangkat_baru["id_perangkat"],
+                    "id_perangkat": perangkat_serangan["id_perangkat"],
                     "waktu_login": (
                         waktu_awal_serangan + timedelta(minutes=menit)
                     ).isoformat(),
@@ -214,21 +221,14 @@ def buat_data_transaksi(pelanggan, pelanggan_mencurigakan):
 
         jumlah_transaksi = random.randint(10, 30)
 
+        # Aktivitas transaksi normal selama 60 hari
         for _ in range(jumlah_transaksi):
             waktu_transaksi = waktu_acak(
                 WAKTU_AWAL,
                 WAKTU_AKHIR
             )
 
-            if mencurigakan:
-                jumlah = random.choice([
-                    2500000,
-                    5000000,
-                    7500000,
-                    10000000
-                ])
-            else:
-                jumlah = random.randint(10000, 500000)
+            jumlah = random.randint(10000, 500000)
 
             status = random.choices(
                 ["BERHASIL", "GAGAL", "MENUNGGU"],
@@ -246,14 +246,16 @@ def buat_data_transaksi(pelanggan, pelanggan_mencurigakan):
 
             nomor_transaksi += 1
 
-        # Aktivitas transaksi cepat dalam rentang waktu pendek
+        # Skenario transaksi mencurigakan
         if mencurigakan:
+
             waktu_awal_transaksi = waktu_acak(
-                WAKTU_AWAL,
-                WAKTU_AKHIR - timedelta(minutes=10)
+                WAKTU_AKHIR - timedelta(minutes=60),
+                WAKTU_AKHIR - timedelta(minutes=30)
             )
 
-            for menit in [0, 1, 2, 3, 5]:
+            # Lima transaksi TOP_UP dalam rentang lima menit
+            for menit in [0, 1, 2, 3, 4]:
                 data.append({
                     "id_transaksi": f"TRX{nomor_transaksi:06d}",
                     "id_pelanggan": id_pelanggan,

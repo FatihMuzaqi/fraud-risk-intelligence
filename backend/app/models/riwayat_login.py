@@ -8,7 +8,7 @@ from app.models.index import IndexModel
 class RiwayatLogin(IndexModel):
     __tablename__ = "riwayat_login"
 
-    id_login = Column(BigInteger, primary_key=True, autoincrement=True)
+    id_login = Column(String(30), primary_key=True)
     id_pelanggan = Column(
         String(30),
         ForeignKey("pelanggan.id_pelanggan"),
