@@ -7,17 +7,27 @@ GET http://127.0.0.1:8000
 #UJI KONEKTIFITAS DATABASE 
 GET http://127.0.0.1:8000/health/database
 
-GET http://127.0.0.1:8000/health/database
+
+###
+GET http://127.0.0.1:8000/api/dashboard/ringkasan
 
 
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
+###
+GET http://127.0.0.1:8000/api/pelanggan
 
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
-GET http://127.0.0.1:8000/health/database
+
+###
+
+GET http://127.0.0.1:8000/api/pelanggan?kata_kunci=PLG0112
+
+
+###
+GET http://127.0.0.1:8000/api/pelanggan/PLG0112
+
+
+###
+GET http://127.0.0.1:8000/api/pelanggan?tingkat_risiko=TINGGI
+
+
+###
+GET http://127.0.0.1:8000/api/pelanggan?halaman=2&batas=10

@@ -1,6 +1,7 @@
 
 from fastapi import FastAPI
-
+from app.routes import dashboard
+from app.routes import dashboard, pelanggan
 from app.database.koneksi import uji_koneksi_database
 
 # Create FastAPI application
@@ -11,6 +12,8 @@ app = FastAPI(
 )
 
 
+app.include_router(dashboard.router)
+app.include_router(pelanggan.router)
 # Main endpoint
 @app.get("/")
 def home():
