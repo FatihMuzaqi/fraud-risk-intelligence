@@ -24,6 +24,8 @@ GET http://127.0.0.1:8000/api/pelanggan?kata_kunci=PLG0112
 ###
 GET http://127.0.0.1:8000/api/pelanggan/PLG0112
 
+###
+GET http://127.0.0.1:8000/api/pelanggan/PLG0112
 
 ###
 GET http://127.0.0.1:8000/api/pelanggan?tingkat_risiko=TINGGI
