@@ -52,6 +52,15 @@ export default function DetailPemeriksaan({ idPemeriksaan, onClose }) {
     };
   }, [idPemeriksaan]);
 
+  useEffect(() => {
+    if (!idPemeriksaan) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') onClose?.();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [idPemeriksaan, onClose]);
+
   if (!idPemeriksaan) return null;
 
   return (

@@ -5,6 +5,8 @@ import { MENU_NAVIGASI } from '../components/menuNavigasi';
 import Header from '../components/Header';
 
 function cariJudulHalaman(pathname) {
+  if (pathname.startsWith('/pelanggan/')) return 'Detail Pelanggan';
+
   const exact = MENU_NAVIGASI.find((item) => item.path === pathname);
   if (exact) return exact.label;
 

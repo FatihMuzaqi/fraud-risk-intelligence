@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ClipboardCheck, Info, X } from 'lucide-react';
 import { simpanHasilPemeriksaan } from '../services/api';
 import {
@@ -18,6 +18,15 @@ export default function FormPemeriksaan({ penilaian, onClose, onSuccess }) {
   const [catatan, setCatatan] = useState('');
   const [validasiError, setValidasiError] = useState('');
   const [menyimpan, setMenyimpan] = useState(false);
+
+  useEffect(() => {
+    if (!penilaian || menyimpan) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') onClose?.();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [penilaian, menyimpan, onClose]);
 
   if (!penilaian) return null;
 
